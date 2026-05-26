@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marcenaria Rápida – Showroom</title>
+  <meta name="description" content="Site showroom premium da Marcenaria Rápida, apresentando visão, equipe e simulador interativo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar glass">
+    <div class="logo">Marcenaria Rápida</div>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#origem">Como Surgiu</a></li>
+      <li><a href="#objetivos">Objetivos</a></li>
+      <li><a href="#simulador">Simulador</a></li>
+      <li><a href="#equipe">Quem Somos</a></li>
+    </ul>
+    <div class="menu-toggle"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1>Transformando Ideias em Móveis Prontos em 10 Minutos</h1>
+      <p class="tagline">Da ideia ao corte optimizado – tudo em um clique.</p>
+      <a href="#simulador" class="cta-button">Experimente Agora</a>
+    </div>
+  </section>
+
+  <!-- Project Summary -->
+  <section class="summary" id="sobre">
+    <h2>Visão do Projeto</h2>
+    <p>Um SaaS multi‑tenant que conecta cliente, projeto, aprovação, produção e montagem em um fluxo contínuo e automatizado.</p>
+  </section>
+
+  <!-- Origin Timeline -->
+  <section class="timeline" id="origem">
+    <h2>Como Surgiu a Ideia</h2>
+    <div class="timeline-container">
+      <div class="timeline-item" data-year="2022">
+        <h3>Problema</h3>
+        <p>Processos manuais, atrasos, orçamento impreciso.</p>
+      </div>
+      <div class="timeline-item" data-year="2023">
+        <h3>Insight</h3>
+        <p>Uso de IA e otimização de corte para reduzir tempo.</p>
+      </div>
+      <div class="timeline-item" data-year="2024">
+        <h3>Solución</h3>
+        <p>Plataforma que automatiza todo o ciclo em minutos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Objectives -->
+  <section class="objectives" id="objetivos">
+    <h2>Objetivos Principais</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Simplicidade</h3>
+        <p>Interface intuitiva, sem curvas de aprendizado.</p>
+      </div>
+      <div class="card">
+        <h3>Automação</h3>
+        <p>IA que gera cortes otimizados e orçamentos instantâneos.</p>
+      </div>
+      <div class="card">
+        <h3>Redução de Erros</h3>
+        <p>Planejamento preciso elimina retrabalhos.</p>
+      </div>
+      <div class="card">
+        <h3>Velocidade</h3>
+        <p>Do projeto ao QR‑Code em menos de 10 min.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Three Motors -->
+  <section class="motors">
+    <h2>Os Três Motores</h2>
+    <div class="grid">
+      <div class="card motor-card">
+        <h3>Motor Paramétrico</h3>
+        <p>Configuração rápida via parâmetros.</p>
+      </div>
+      <div class="card motor-card">
+        <h3>Motor 3D</h3>
+        <p>Visualização e ajuste em Three.js.</p>
+      </div>
+      <div class="card motor-card">
+        <h3>Motor IA</h3>
+        <p>Detecção de ambiente e recomendação de design.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Simulator -->
+  <section class="simulator" id="simulador">
+    <h2>Simulador Interativo</h2>
+      <div class="simulator-container">
+        <p>Selecione uma foto do ambiente e siga cada passo do fluxo.</p>
+        <button id="start-sim" class="cta-button">Iniciar Simulação</button>
+        <div id="sim-video" class="sim-video hidden"></div>
+      </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="team" id="equipe">
+    <h2>Quem Somos</h2>
+    <div class="team-grid">
+      <div class="team-card">
+        <img src="foto original - Copia.png" alt="Júlio" class="avatar-img"/>
+        <h3>Júlio</h3>
+        <p>CEO & Visionário</p>
+      </div>
+      <div class="team-card">
+        <img src="foto gi.png" alt="Giandra" class="avatar-img"/>
+        <h3>Giandra</h3>
+        <p>UX/UI & Branding</p>
+      </div>
+      <div class="team-card">
+        <img src="foto sp.png" alt="Sophia" class="avatar-img"/>
+        <h3>Sophia</h3>
+        <p>Frontend & Three.js</p>
+      </div>
+      <div class="team-card">
+        <img src="foto jp.png" alt="João Pedro" class="avatar-img"/>
+        <h3>João Pedro</h3>
+        <p>Modelos de visão computacional</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 Marcenaria Rápida – Todos os direitos reservados.</p>
+    <p>Stack: HTML·CSS·JavaScript·Three.js·Google Fonts</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
